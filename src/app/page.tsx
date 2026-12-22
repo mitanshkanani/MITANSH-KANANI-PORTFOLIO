@@ -1,27 +1,25 @@
-import type { Metadata } from "next";
-import { PortfolioContent } from "@/components/portfolio-content";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+import { Hero } from "@/components/hero/hero";
+import { Work } from "@/components/work/work";
+import { Experience } from "@/components/experience";
+import { Approach } from "@/components/approach";
+import { Education } from "@/components/education";
+import { Contact } from "@/components/contact/contact";
 
-export const metadata: Metadata = {
-    title: "Mitansh Kanani — Portfolio",
-    description:
-        "Mitansh Kanani — Founder, Software Engineer, AI/ML Engineer. Building GOCO (a programming language, compiler and IDE), AI-assisted platforms, and full-stack systems.",
-    openGraph: {
-        title: "Mitansh Kanani — Portfolio",
-        description:
-            "Founder at GOCO. Building a programming language, compiler, and IDE. Software engineer focused on compilers, developer tooling, and applied machine learning.",
-        type: "website",
-        url: "/",
-    },
-    alternates: { canonical: "/" },
-};
-
-/**
- * Root page — Server Component for SEO metadata.
- *
- * The interactive, multi-section portfolio body lives in PortfolioContent
- * (a Client Component) so Lucide icon components embedded in project data
- * never cross the RSC serialization boundary.
- */
 export default function HomePage() {
-    return <PortfolioContent />;
+  return (
+    <>
+      <SiteHeader />
+      <main>
+        <Hero />
+        <Work />
+        <Experience />
+        <Approach />
+        <Education />
+      </main>
+      <Contact />
+      <SiteFooter />
+    </>
+  );
 }

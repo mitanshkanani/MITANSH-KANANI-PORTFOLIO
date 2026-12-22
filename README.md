@@ -1,34 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# mitanshkanani.dev
 
-## Getting Started
+My portfolio. The headline is printed by a small GOCO program you can edit, and the full stop after my name runs it.
 
-First, run the development server:
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The contact form sends through [Resend](https://resend.com). Put `RESEND_API_KEY` in `.env.local` to try it locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Where things are
 
-## Learn More
+| Path | What it holds |
+| --- | --- |
+| `src/content` | All the words: projects, experience, education, links. Start here to update the site. |
+| `src/components` | One file or folder per section. The project exhibits are in `components/work`. |
+| `src/lib/goco` | The tokenizer and interpreter behind the headline. A small subset of GOCO. |
+| `src/lib/shape-net` | The forward pass of my Java CNN, with its exported weights. |
+| `scripts/train-shape-net` | How those weights were trained. |
+| `src/app/globals.css` | Colours, type and the few custom components. |
 
-To learn more about Next.js, take a look at the following resources:
+`npm test` checks the interpreter against the GOCO docs and the network against the Java original.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Type
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[Anek](https://github.com/EkType/Anek) by Ek Type and Spline Sans Mono, both under the SIL Open Font License.
